@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+   <!--<title><%= htmlWebpackPlugin.options.title %></title> -->
+   <title>Webpack</title>
+  </head>
+  <body>
+    <header class="header">
+        <div class="header__right">
+            <button class="header__button header__button--burger" type="button">
+                <img class="icon" src="menu/burger.svg" alt="burger">
+            </button>
+        
+        <!-- для min-width: 596px-->
+            <div class="header__divider header__divider--first"></div>
+
+            <a class="header__logo" href="/">
+                <img src="menu/logo_cps.svg" alt="logo">
+            </a>
+        </div>
+        
+        <!-- для min-width: 596px-->
+        <div class="header__left">
+            <div class="header__button header__button--additional">
+                <button class="header__button header__button--call" type="button">
+                    <img class="icon" src="menu/call.svg" alt="call">
+                </button>
+                <button class="header__button header__button--chat" type="button">
+                    <img class="icon" src="menu/chat.svg" alt="chat">
+                </button>
+                <button class="header__button header__button--profile" type="button">
+                    <img class="icon" src="menu/profile.svg" alt="profile">
+                </button>
+            </div>
+        
+            <div class="header__divider header__divider--second"></div>
+
+            <div class="header__button header__button--last">
+                <button class="header__button header__button--repair" type="button">
+                    <img class="icon" src="menu/repair.svg" alt="repair">
+                </button>
+                <button class="header__button header__button--checkstatus" type="button">
+                    <img class="icon" src="menu/checkstatus.svg" alt="checkstatus">
+                </button>
+            </div>
+        </div>
+    </header>
+     
+
+    <main class="info">
+        <div class="info__top">
+            <h1>Услуги и сервисы</h1>
+        
+            <!-- для min-width:1120px-->
+            <div class="button button__main">
+                <button class="header__button header__button--repair--main" type="button">
+                    <span class="header__button--text">Оставить заявку</span>
+                    <img class="icon" src="menu/repair.svg" alt="repair">
+                </button>
+                <button class="header__button header__button--checkstatus--main" type="button">
+                    <span class="header__button--text">Статус ремонта</span>
+                    <img class="icon" src="menu/checkstatus.svg" alt="checkstatus">
+                </button>
+            </div>
+        </div>
+       
+        <nav class="menu">
+            <ul class="menu__list">
+                <li class="menu__item menu__item--current">
+                    <a class="menu__link" href="/">Ремонтируемые устройства</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Дополнительные услуги</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Цены на услуги </a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Адреса сервисных центров</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Специальные цены</a>
+                </li>
+                 <li class="menu__item menu__item">
+                    <a class="menu__link menu__link--reviews" href="/">Отзывы</a>
+                </li>
+            </ul>
+        </nav>
+        
+        <div class="info__container">
+            <div class="info__description">
+                <p class="text text__short">Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с официальной гарантией производителя.</p>
+                        
+                <!-- для min-width: 596px-->
+                <p class="text text__medium">Мы успешно работаем с 1992 года и заслужили репутацию надежного партнера</p>
+                
+                <!-- для min-width: px-->
+                <p class="text text__full">Мы успешно работаем с 1992 года и заслужили репутацию надежного партнера, что подтверждает большое количество постоянных клиентов. Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою очередь, советуют нас родным и близким.</p>
+                
+                <button class="button button__read-more">
+                    <span class="button__icon">
+                        <img src="main/read_more_icon.svg" alt="icon">
+                    </span>
+                    <span class="button__text">Читать далее</span>
+                </button>
+            </div>    
+        
+            <img class="info__img" src="main/main_img.png" alt="CPS">
+        </div>
+    
+
+
+    </main>
+
+    <aside>
+        <div class="header__icon header__icon--left">
+            <button class="button button__left">
+                <img class="icon" src="src2/icon/burger.svg" alt="cancel">
+            </button>
+            <img class="logo" src="src2/icon/logo_cps.svg" alt="logo">
+        </div>
+
+        <div class="header__icon header__icon--right">
+            <button class="button button__right">
+                <img src="src2/icon/search.svg" alt="search">
+            </button>
+        </div>
+    </header>
+  <div class="main_part">
+    <main class="main">
+        <nav class="menu">
+            <ul class="menu__list">
+                <li class="menu__item menu__item--current">
+                    <a class="menu__link menu__link--current" href="/">Ремонт техники</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Услуги и сервисы</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Корпоративным клиентам</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Продавцам техники</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Партнерам</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Производителям</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Наши сервисные центры</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="/">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__info">
+            <div class="footer__icon">
+                <button class="button">
+                    <img class="icon" src="src2/icon/call.svg" alt="call">
+                </button>
+                <button class="button">
+                    <img class="icon" src="src2/icon/chat.svg" alt="chat">
+                </button>
+                <button class="button">
+                    <img class="icon" src="src2/icon/profile.svg" alt="profile">
+                </button>
+            </div>
+
+            <p class="email">mail@cps.com</p>
+            <h1 class="phone">8 800 890 8900</h1>
+        </div>
+        
+        <nav class="language">
+            <ul class="language__list">
+                <li class="language__item language__item--current"><a class="language__link language__link--current" href="/">RU</a></li>
+                <li class="language__item"><a class="language__link" href="/">EN</a></li>
+                <li class="language__item"><a class="language__link" href="/">CH</a></li>
+            </ul>
+        </nav>
+    </footer>
+  </div>
+    </aside>
+        <div class="title">
+        <p>Ремонт техники различных брендов</p>
+    </div>
+
+
+
+    <div class="swiper-container">
+        <div class="swiper-wrapper swiper-wrapper__all">
+            
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/lenovo.svg" alt="lenovo">
+                    <img src="img/arrow.svg" alt="">   
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/samsung.svg" alt="samsung">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/apple.svg" alt="apple">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/vs.svg" alt="vs">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/bosch.svg" alt="bosch">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/hp.svg" alt="hp">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="image-slider">
+                    <img src="img/acer.svg" alt="acer">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+            <div class="swiper-slide" id="sony">
+                <div class="image-slider">
+                    <img src="img/sony.svg" alt="sony">
+                    <img src="img/arrow.svg" alt="">
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <button id="toggleButton">
+        <div id="iconContainer">
+            <img src="img/icon.svg" alt="" id="icon">
+        </div>
+        <p id="text">Показать все</p>
+    </button>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+  </body>
+</html>
